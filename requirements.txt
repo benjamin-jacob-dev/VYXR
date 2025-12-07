@@ -1,0 +1,15 @@
+# ================================================
+#   VYXR — Cyber Neon Engine
+#   Dépendances officielles
+# ================================================
+
+customtkinter>=5.2.0
+opencv-python>=4.8.0
+numpy>=1.21.0
+Pillow>=9.0.0
+imageio[ffmpeg]>=2.31.0
+imageio-ffmpeg>=0.4.8
+matplotlib>=3.7.0
+
+# Note : imageio[ffmpeg] installe automatiquement imageio + le plugin ffmpeg
+#        imageio-ffmpeg est ajouté pour compatibilité maximale sur tous les OS
